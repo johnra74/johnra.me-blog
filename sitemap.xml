@@ -251,6 +251,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.johnra.me/2026/12/12/to-my-father/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.johnra.me/2026/12/20/the-review-tax/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.johnra.me/about-me/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
